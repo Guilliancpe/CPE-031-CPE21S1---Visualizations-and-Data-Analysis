@@ -1,6 +1,7 @@
 #ifndef SINGLY_LL_H // header filename
 #define SINGLY_LL_H //  file name
 
+
 template <typename T> // This makes the class accept any data type
 class SingleList{
     public:
